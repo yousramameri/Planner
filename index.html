@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Weekly Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="planner">
+
+  <!-- HEADER -->
+  <header>
+    <h1 contenteditable="true">Weekly Planner</h1>
+    <p contenteditable="true">Semaine du :</p>
+    <button id="printBtn">Imprimer le planner</button>
+  </header>
+
+  <!-- PRIORITÉS -->
+  <section class="priorities">
+    <h2>Priorités</h2>
+    <ul>
+      <li contenteditable="true"></li>
+      <li contenteditable="true"></li>
+      <li contenteditable="true"></li>
+    </ul>
+  </section>
+
+  <!-- TODO -->
+  <section class="todo">
+    <h2>To-do</h2>
+    <ul>
+      <li contenteditable="true"></li>
+      <li contenteditable="true"></li>
+      <li contenteditable="true"></li>
+      <li contenteditable="true"></li>
+    </ul>
+  </section>
+
+  <!-- NOTES -->
+  <section class="notes">
+    <h2>Notes</h2>
+    <div class="box" contenteditable="true"></div>
+  </section>
+
+  <!-- RENDEZ-VOUS IMPORTANTS -->
+  <section class="appointments">
+    <h2>Rendez-vous importants</h2>
+    <p contenteditable="true">Ex : Réunion 10h, Dentiste 15h…</p>
+  </section>
+
+  <!-- PLANNING HEBDOMADAIRE -->
+  <section class="schedule">
+    <h2>Planning hebdomadaire</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th contenteditable="true">Heure</th>
+          <th>Dimanche</th>
+          <th>Lundi</th>
+          <th>Mardi</th>
+          <th>Mercredi</th>
+          <th>Jeudi</th>
+          <th>Vendredi</th>
+          <th>Samedi</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- Exemple d'heures, toutes modifiables -->
+        <tr>
+          <td contenteditable="true">06:00</td>
+          <td contenteditable="true"></td><td contenteditable="true"></td>
+          <td contenteditable="true"></td><td contenteditable="true"></td>
+          <td contenteditable="true"></td><td contenteditable="true"></td>
+          <td contenteditable="true"></td>
+        </tr>
+        <tr><td contenteditable="true">07:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">08:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">09:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">10:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">11:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">12:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">13:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">14:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">15:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">16:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">17:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">18:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">19:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">20:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">21:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+        <tr><td contenteditable="true">22:00</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+
+<!-- JS pour bouton imprimer -->
+<script>
+    document.getElementById('printBtn').addEventListener('click', function() {
+      alert("Pour un meilleur rendu du PDF, choisissez le mode PAYSAGE dans les options d'impression !");
+      window.print();
+    });
+  </script>
+  
+
+</body>
+</html>
